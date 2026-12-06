@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سوي شوكو — صفحة طلب</title>
+<meta name="description" content="صفحة طلب تجريبية لسوي شوكو: البكجات والأسعار من كتالوجهم، والطلب عبر واتساب.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --bg:#faf6f0; --card:#fffdfa; --line:#ece2d4; --ink:#221b13; --ink2:#6b5b48;
+  --brand:#8a5a2b; --price:#1f6b5f;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink); line-height:1.7;
+  font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Geeza Pro",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.page{max-width:820px;margin:0 auto;padding:20px 16px 56px}
+.head h1{margin:0 0 6px;font-size:30px;line-height:1.3;font-weight:700}
+.fact{margin:0 0 10px;color:var(--brand);font-size:15px;font-weight:600}
+.intro{margin:0;color:var(--ink2);font-size:16px}
+.hero{margin-top:24px;padding:24px 20px 22px;border-radius:24px;background:#fcf4ea;text-align:center}
+.logo{display:block;width:150px;height:auto;margin:0 auto 10px}
+.tagline{margin:0;color:#8a6535;font-size:14px;line-height:22px}
+.hero-photo{display:block;width:100%;height:auto;margin-top:16px;border-radius:24px}
+.group{margin-top:36px}
+.label{margin:0 0 6px;font-size:20px;font-weight:700}
+.label:after{content:"";display:block;width:44px;height:3px;border-radius:2px;background:#e2c9a3;margin-top:8px}
+.label + .featured, .label + .grid, .label + .gallery, .label + .steps, .label + p{margin-top:18px}
+.featured{display:grid;grid-template-columns:1fr;gap:20px;align-items:start}
+.featured-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.price{margin:0;color:var(--price);font-size:24px;font-weight:700;line-height:1.4}
+.featured-photo{display:block;width:100%;height:auto;border-radius:20px}
+.bullets{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.bullets li{position:relative;padding-right:18px;font-size:16px}
+.bullets li:before{content:"";position:absolute;right:0;top:11px;width:7px;height:7px;border-radius:50%;background:#c8a06a}
+.meta{margin:0;color:var(--ink2);font-size:14px;line-height:22px}
+.callout{margin:0;padding:14px 16px;border-radius:14px;background:#fff6e6;border-right:4px solid #d9a33a;width:100%}
+.callout-title{margin:0 0 4px;font-size:14px;font-weight:700;color:#8a5a15}
+.callout p{margin:0;font-size:14px;line-height:22px;color:#5b4a2f}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;text-align:center;line-height:1.4}
+.btn-primary{background:#6b3f2a;color:#fff}
+.btn-secondary{background:#fff;color:#6b3f2a;border:1px solid #d9c9b4}
+.grid{display:grid;grid-template-columns:1fr;gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--card)}
+.card-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.card-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:12px;padding:16px 16px 20px}
+.card-name{margin:0;font-size:19px;font-weight:700;line-height:1.45}
+.card-price{margin:0;color:var(--ink2);font-size:15px;font-weight:600}
+.caption{margin:0;color:var(--ink2);font-size:13px;line-height:21px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.steps li{counter-increment:s;position:relative;padding-right:44px;font-size:16px;min-height:30px;display:flex;align-items:center}
+.steps li:before{content:counter(s);position:absolute;right:0;top:0;width:30px;height:30px;border-radius:50%;background:#f3e6d2;color:#8a5a2b;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.note{margin:16px 0 18px;color:var(--ink2);font-size:15px}
+.closing{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink2);font-size:13px;line-height:22px}
+.closing a{color:var(--brand)}
+@media (min-width:768px){
+  .page{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px 44px 56px;margin:32px auto}
+  .head h1{font-size:34px}
+  .logo{width:180px}
+  .featured{grid-template-columns:1fr 1fr;gap:28px}
+  .featured-photo{max-height:420px;object-fit:cover}
+  .grid{grid-template-columns:1fr 1fr;gap:24px}
+  .grid-three{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr);gap:14px}
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="head">
+    <h1>سوي شوكو</h1>
+    <p class="fact">شوكولاتة وضيافة للمناسبات</p>
+    <p class="intro">البكجات والأسعار من كتالوجكم، وصفحة الطلب جاهزة. الطلب يتم عبر واتساب، وهذه نسخة تجريبية لعرض الشكل فقط.</p>
+  </header>
+
+  <div class="hero">
+    <img class="logo" src="photos/logo.png" alt="شعار سوي شوكو">
+    <p class="tagline">نشاركم أسعد اللحظات، لتجهيز مناسباتكم وحفلاتكم</p>
+  </div>
+  <img class="hero-photo" src="photos/hero.jpg" alt="صينية شوكولاتة مغطاة بالفراولة والتوت الأسود">
+
+  <section class="group">
+    <h2 class="label">البكج المميز</h2>
+    <div class="featured">
+      <div class="featured-body">
+        <p class="price">1200 ريال</p>
+        <ul class="bullets">
+          <li>2 صينية شوكلت</li>
+          <li>1 صينية موالح</li>
+        </ul>
+        <p class="meta">الوزن: كيلو وربع</p>
+        <div class="callout">
+          <p class="callout-title">قبل الطلب</p>
+          <p>السعر لا يشمل تأمين الصواني، ولا يشمل التوصيل داخل الرياض.</p>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A8%D9%83%D8%AC%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%281200%20%D8%B1%D9%8A%D8%A7%D9%84%3A%20%D8%B5%D9%8A%D9%86%D9%8A%D8%AA%D9%8A%D9%86%20%D8%B4%D9%88%D9%83%D9%84%D8%AA%20%D9%88%D8%B5%D9%8A%D9%86%D9%8A%D8%A9%20%D9%85%D9%88%D8%A7%D9%84%D8%AD%D8%8C%20%D9%83%D9%8A%D9%84%D9%88%20%D9%88%D8%B1%D8%A8%D8%B9%29.">اطلب البكج على واتساب</a>
+      </div>
+      <img class="featured-photo" src="photos/pkg-featured.jpg" alt="صينيتان من الشوكولاتة على صينية تقديم">
+    </div>
+  </section>
+
+  <section class="group">
+    <h2 class="label">بكجات أخرى</h2>
+    <div class="grid">
+      <article class="card">
+        <img class="card-photo" src="photos/pkg-reception.jpg" alt="صينية شوكولاتة وردية مليئة بقطع الشوكولاتة والمكسرات">
+        <div class="card-body">
+          <h3 class="card-name">بكج الاستقبال</h3>
+          <p class="price">2200 ريال</p>
+          <ul class="bullets">
+            <li>2 صينية شوكلت مكشوف</li>
+            <li>1 صينية شوكلت ألوان</li>
+            <li>1 صينية شوكلت أسماء</li>
+          </ul>
+          <p class="meta">الوزن: كيلو ونصف. إضافة صينية موالح: 375 ريال.</p>
+          <div class="callout">
+            <p class="callout-title">قبل الطلب</p>
+            <p>السعر لا يشمل تأمين الصواني، ولا يشمل التوصيل داخل الرياض.</p>
+          </div>
+          <a class="btn btn-secondary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A8%D9%83%D8%AC%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84%20%282200%20%D8%B1%D9%8A%D8%A7%D9%84%D8%8C%20%D9%83%D9%8A%D9%84%D9%88%20%D9%88%D9%86%D8%B5%D9%81%29.">اطلب على واتساب</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-photo" src="photos/pkg-events.jpg" alt="كيك مناسبات مزين بقطع شوكولاتة ملونة">
+        <div class="card-body">
+          <h3 class="card-name">بكجات المناسبات</h3>
+          <p class="card-price">السعر عند الطلب</p>
+          <ul class="bullets">
+            <li>صواني شوكلت، أو شوكلت وموالح معاً</li>
+          </ul>
+          <p class="meta">من 20 إلى 450 شخصاً. الحجم: كيلو وربع أو كيلو ونصف.</p>
+          <p class="caption">الأسعار تُحدَّد حسب عدد الأشخاص وحجم الصينية. للبكجات 100 شخص وأكثر يشمل السعر المشرفة والتوصيل داخل الرياض.</p>
+          <a class="btn btn-secondary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A8%D9%83%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA.">اسأل عن السعر</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2 class="label">من الكتالوج</h2>
+    <div class="grid grid-three">
+      <article class="card">
+        <img class="card-photo" src="photos/cat-trays.jpg" alt="صينية زجاجية مموجة فيها قطع شوكولاتة مرتبة">
+        <div class="card-body">
+          <h3 class="card-name">صواني الشوكولاتة</h3>
+          <p class="card-price">السعر عند الطلب</p>
+          <a class="btn btn-secondary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%B5%D9%88%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9.">اطلب على واتساب</a>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-photo" src="photos/cat-strawberry.jpg" alt="صينية خضراء مليئة بالفراولة المغطاة بالشوكولاتة">
+        <div class="card-body">
+          <h3 class="card-name">تشوكلت بالفراولة</h3>
+          <p class="card-price">السعر عند الطلب</p>
+          <a class="btn btn-secondary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%AA%D8%B4%D9%88%D9%83%D9%84%D8%AA%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9.">اطلب على واتساب</a>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-photo" src="photos/cat-bouquet.jpg" alt="بوكيهات هدايا من الشوكولاتة والمكسرات ملفوفة بالتول الوردي">
+        <div class="card-body">
+          <h3 class="card-name">بوكيهات وهدايا</h3>
+          <p class="card-price">السعر عند الطلب</p>
+          <a class="btn btn-secondary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A8%D9%88%D9%83%D9%8A%D9%87%D8%A7%D8%AA%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7.">اطلب على واتساب</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2 class="label">من أعمالهم</h2>
+    <div class="gallery">
+      <img src="photos/g1.jpg" alt="صينية شوكولاتة طويلة مغطاة بالشوكولاتة والمكسرات، ومزينة بالورد">
+      <img src="photos/g2.jpg" alt="قالب شوكولاتة كبير على شكل هلال مملوء بالشوكولاتة والمكسرات">
+      <img src="photos/g3.jpg" alt="صينية مستطيلة من قطع الشوكولاتة بالمكسرات على ورق ذهبي">
+      <img src="photos/g4.jpg" alt="صينية دائرية من قطع الشوكولاتة مرتبة بشكل دائري">
+      <img src="photos/g5.jpg" alt="طبق أخضر على شكل زهرة فيه قطع شوكولاتة دائرية">
+      <img src="photos/g6.jpg" alt="طبق أخضر على شكل ورقة فيه شوكولاتة ملونة بالمكسرات">
+    </div>
+  </section>
+
+  <section class="group">
+    <h2 class="label">كيف تطلب</h2>
+    <ol class="steps">
+      <li>اختر البكج أو الصينية من الصفحة.</li>
+      <li>اضغط زر واتساب، وتفتح المحادثة برسالة جاهزة فيها اسم الطلب.</li>
+      <li>نؤكد لكم السعر والتوصيل على واتساب.</li>
+    </ol>
+    <p class="note">الطلب يتم عبر واتساب فقط. لا يوجد دفع على هذه الصفحة.</p>
+    <a class="btn btn-primary" href="https://wa.me/966564174088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D9%84%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B7%D9%84%D8%A8.">اطلب على واتساب</a>
+  </section>
+
+  <p class="closing">
+    صفحة تجريبية أُعدت لعرض شكل صفحة الطلب لسوي شوكو؛ الصور والأسعار من كتالوجهم. لا يوجد دفع إلكتروني ولا حجز.
+    تصميم الصفحة: <a href="https://akasiagum.com">akasiagum.com</a>
+  </p>
+
+</main>
+</body>
+</html>
